@@ -1,0 +1,78 @@
+/*CSS FOR ELEMENTS*/
+body {
+    background-color:#3a3a3b;
+    color:#e3e3e8;
+    font-family:"Arial", sans-serif;
+}
+
+h1{
+    font-family:"Verdana", sans-serif;
+    font-size:40px;
+    margin-left:4%;
+}
+
+h2{
+    font-family:"Verdana", sans-serif;
+    font-size:36px;
+}
+
+p {
+    line-height: 1.5;
+    font-size:20px;
+    margin-left:4%;
+    margin-right:4%;
+}
+
+hr{
+    margin:25px 0 50px 0;
+}
+
+/*CSS FOR ATTRIBUTES (INDEX.HTML)*/
+.topnav {
+    margin-right:4%;
+    margin-left:auto;
+    font-size:20px;
+    display: flex;
+    align-items: center;
+}
+
+.topopt{
+    margin:0 25px 0 25px;
+    color:#e3e3e8;
+    text-decoration:none;
+}
+
+.back {
+    display:flex;
+    margin-left:4%;
+    margin-right:auto;
+    color:#e3e3e8;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.main{
+    width:25%;
+    height:500px;
+    float:left;
+    border-style: solid;
+    margin-left:4%;
+    margin-right:4%;
+    border-radius:15px;
+}
+
+.left{
+    float:left;
+    width:15%;
+    border-style: solid;
+    margin:5px 0 0 0;
+    padding:0 10px 0 10px;
+}
+
+.right{
+    float:right;
+    width:75%;
+    border-style: solid;
+    margin:5px 70px 0 0;
+    padding:0 10px 0 10px;
+}
